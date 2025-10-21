@@ -1,0 +1,13 @@
+/* Reset Styles */
+* { 
+  box-sizing: border-box;
+  margin: 0; 
+  padding: 0;
+  font-family: Arial; 
+}
+
+body {
+  background: linear-gradient(135deg, #222f3d, #ACB6E5);
+  color: #333;
+  min-height: 100vh;
+}
